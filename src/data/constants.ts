@@ -70,7 +70,7 @@ export const PERSONAL_INFO = {
   title: 'Full-Stack Developer',
   email: 'somtochinwekee@gmail.com',
   location: 'Remote / Worldwide',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/files/resume_fullstack.pdf',
   heroHeadline: 'I build digital products that solve real problems.',
   heroSubheadline: 'Full-stack developer focused on building reliable web and mobile applications, scalable APIs, authentication systems, payment integrations, and modern user experiences.',
   aboutHeadline: 'A developer who thinks beyond the code.',
