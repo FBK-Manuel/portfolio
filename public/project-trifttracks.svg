@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0ea5e9"/>
+  <rect x="100" y="200" width="600" height="200" rx="8" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="400" cy="300" r="60" fill="none" stroke="white" stroke-width="4"/>
+  <path d="M370,300 L400,270 L430,300" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="420" font-family="system-ui" font-size="24" fill="white" text-anchor="middle" font-weight="600">TriftTracks</text>
+  <text x="400" y="460" font-family="system-ui" font-size="16" fill="rgba(255,255,255,0.7)" text-anchor="middle">Logistics and Transportation</text>
+</svg>
