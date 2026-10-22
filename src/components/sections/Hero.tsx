@@ -173,7 +173,7 @@ export default function Hero() {
                 </span>
               </motion.div>
               <motion.div
-                animate={{ y: [0, 10, 0] }}
+                animate={{ y: [0, -10, 0] }}
                 transition={{
                   duration: 4,
                   repeat: Infinity,
@@ -183,6 +183,19 @@ export default function Hero() {
               >
                 <span className="text-xs font-mono text-[var(--accent)]">
                   PHP
+                </span>
+              </motion.div>
+              <motion.div
+                animate={{ y: [0, 10, 0] }}
+                transition={{
+                  duration: 4,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                }}
+                className="absolute -bottom-4 -right-8 bg-[var(--bg-card)] border border-[var(--border-color)] rounded-lg px-3 py-2 shadow-lg"
+              >
+                <span className="text-xs font-mono text-[var(--accent)]">
+                  Node.js
                 </span>
               </motion.div>
               <motion.div
