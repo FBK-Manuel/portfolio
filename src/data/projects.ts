@@ -2,44 +2,47 @@ import { Project } from '@/types';
 
 export const projects: Project[] = [
   {
-    id: "wearhfg",
-    name: "Hunger For God",
+    id: "pretty-data",
+    name: "Pretty Data",
     description:
-      "A modern, soul‑nourishing church website that connects believers with sermons, events, prayer requests, and community life. Designed to spread the Gospel and foster spiritual growth.",
+      "Everyday digital services, made simple. Pretty Data brings mobile data, airtime, electricity bills, and TV subscriptions into one clean, secure account — so paying for what you need takes seconds, not stress.",
     problem:
-      "Many church communities struggle to maintain an engaging online presence. Members lacked a central hub to access teachings, stay informed about events, request prayer, and connect with one another. The church needed a digital platform that reflects its mission and serves both regular attendees and seekers.",
+      "Everyday bill payments and mobile top-ups often involve juggling multiple cluttered apps, slow interfaces, and unclear transaction statuses. Users needed a single, fast, and reliable hub to purchase data, buy airtime, and settle utility bills without friction.",
     solution:
-      "Built a full‑featured website with a rich sermon library (audio/video), an event calendar, a prayer request system, and a blog for devotional content. The platform is content‑managed so that pastors can easily upload new sermons and announcements without technical help.",
+      "Built a responsive, mobile-first digital services platform with an app-like dashboard. Users can fund their wallet seamlessly via Paystack, trigger instant VTU purchases, toggle balance privacy, and track filterable transaction histories with clear statuses.",
     myRole:
-      "Led the end‑to‑end development – from UI/UX design to full‑stack implementation. Built a custom CMS for content management, integrated a media player for sermons, and developed a responsive frontend with React and Tailwind CSS.",
+      "Led the end-to-end architecture and full-stack development — designing the mobile-first React and TypeScript interface, engineering the Node.js/Express REST API with Prisma and MySQL, and integrating Paystack and VTU.ng payment and fulfillment gateways.",
     architecture:
-      "The frontend is built with React and TypeScript, styled with Tailwind CSS. The backend uses Laravel with a MySQL database, serving a REST API. Admin content is managed via a secure dashboard, and sermons are stored with CDN integration for fast streaming.",
+      "The frontend is built with React and TypeScript, styled with Tailwind CSS for a responsive, app-like experience featuring mobile bottom navigation. The backend runs on Node.js and Express, exposing RESTful APIs backed by Prisma ORM and a MySQL database, with Paystack handling wallet funding and VTU.ng powering automated service delivery.",
     challenges:
-      "Ensuring the sermon media loads fast and is accessible on mobile networks – solved by using a CDN and lazy loading. Another challenge was building an intuitive admin interface for non‑technical pastors; a user‑friendly dashboard was designed with clear workflows.",
+      "Ensuring reliable transaction reconciliation between Paystack wallet funding and third-party VTU.ng fulfillment APIs — solved by implementing robust webhook verification, idempotent transaction handling, and clear status tracking in MySQL.",
     results:
-      "The website now serves as the church's digital home, with weekly sermon downloads and event registrations growing steadily. The prayer request feature has strengthened community bonds, and the site has received positive feedback from both members and visitors.",
+      "Delivered a fast, production-ready web platform live at prettydata.ng that streamlines everyday digital utilities into one-tap actions, giving users real-time transaction transparency, balance privacy controls, and dependable service fulfillment.",
     technologies: [
       "React",
       "TypeScript",
       "Tailwind CSS",
-      "Laravel",
+      "Node.js",
+      "Express",
+      "Prisma",
       "MySQL",
       "REST API",
-      "CDN",
+      "Paystack",
+      "VTU.ng",
     ],
     keyFeatures: [
-      "Sermon library (audio/video)",
-      "Event calendar with registration",
-      "Prayer request submission",
-      "Devotional blog",
-      "Admin content management system",
-      "Responsive mobile‑first design",
-      "Social media integration",
+      "Quick actions for mobile data, airtime, electricity bills, and TV subscriptions",
+      "App-like, mobile-first dashboard with bottom navigation",
+      "One-tap wallet balance privacy toggle (hide/reveal)",
+      "Filterable transaction history with real-time statuses",
+      "Automated wallet funding via Paystack integration",
+      "Instant digital service fulfillment via VTU.ng API",
+      "Account and security controls in settings",
     ],
-    githubUrl: "https://github.com/FBK-Manuel/wearehfg",
-    liveUrl: "https://wearhfg.org",
-    image: "/project-hfg.svg", // update if you have a logo
-    category: "Church & Community",
+    githubUrl: "https://github.com/FBK-Manuel/pretty-data",
+    liveUrl: "https://prettydata.ng",
+    image: "/project-pretty-data.svg", // update with your Pretty Data logo path
+    category: "Fintech & Digital Services",
   },
 
   {
@@ -120,7 +123,7 @@ export const projects: Project[] = [
       "User accounts & favorites",
       "Sales analytics dashboard",
     ],
-    githubUrl: "https://github.com/FBK-Manuel/trevorstore-backend",
+    githubUrl: "https://github.com/FBK-Manuel/trevor_beats_store_fk",
     liveUrl: "https://trevorbeats.com",
     image: "/files/trevovbeats-logo.png",
     category: "Music Marketplace",
@@ -211,7 +214,7 @@ export const projects: Project[] = [
   },
 
   {
-    id: "admin_aceonia",
+    id: "admin_acezonia",
     name: "Acezonia Admin Panel",
     description:
       "A powerful administrative dashboard for the Acezonia platform, providing real‑time oversight of users, content, transactions, and system performance in one unified interface.",
