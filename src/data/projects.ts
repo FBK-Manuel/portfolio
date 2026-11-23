@@ -171,45 +171,47 @@ export const projects: Project[] = [
   },
 
   {
-    id: "skillwave",
-    name: "SkillWave Admin Panel",
+    id: "pretty-data-admin",
+    name: "Pretty Data Admin Panel",
     description:
-      "A powerful admin dashboard for the SkillWave gig‑economy platform, where users can hire skilled professionals for on‑demand tasks. The panel controls every aspect of the mobile app (Android & iOS), from user management to task moderation and financial oversight.",
+      "A comprehensive administrative control center for the Pretty Data digital services platform. Designed to oversee user wallets, monitor Paystack inflows and VTU.ng fulfillment logs, manage service pricing, and maintain operational transparency across mobile data, airtime, electricity, and TV transactions.",
     problem:
-      "The SkillWave mobile app needed a robust back‑end control center to handle user registrations, task postings, payments, disputes, and analytics. Without a unified admin interface, moderating content, managing transactions, and tracking platform health was time‑consuming and error‑prone.",
+      "Managing a live digital utility and VTU platform requires real-time visibility into wallet funding, third-party API fulfillment statuses, and user account activity. Without a unified administrative console, tracking failed transactions, reconciling Paystack deposits with VTU.ng deliveries, and updating service plans would be slow and error-prone.",
     solution:
-      "Built a full‑featured React admin panel with real‑time updates, comprehensive data tables, role‑based access, and a clean, mobile‑responsive design. The dashboard provides super‑admins and moderators with tools to manage users, approve tasks, monitor payments, and view key metrics at a glance.",
+      "Built a secure, responsive React and TypeScript admin dashboard integrated directly with the Pretty Data backend. Administrators can monitor platform revenue, inspect and filter every wallet and utility transaction, manage user accounts, configure data/service pricing, and resolve failed or pending VTU deliveries from one clean interface.",
     myRole:
-      "Led the frontend development using React and TypeScript, integrating with a REST API backend. Designed the UI/UX with Tailwind CSS, implemented state management (Redux Toolkit), and built reusable components for tables, charts, and forms. Also contributed to the backend API design to ensure smooth data flow.",
+      "Led the end-to-end architecture and full-stack implementation — designing the administrative UI in React, TypeScript, and Tailwind CSS, building protected role-based REST API endpoints in Node.js and Express with Prisma and MySQL, and integrating real-time reconciliation views for Paystack and VTU.ng.",
     architecture:
-      "The admin panel is a React SPA with TypeScript and Tailwind CSS, using Redux Toolkit for state and RTK Query for API caching. It consumes a Laravel backend with a PostgreSQL database. Real‑time notifications are handled via WebSockets (Pusher). Authentication is JWT‑based with role‑based permissions.",
+      "The admin interface is built with React, TypeScript, and Tailwind CSS, communicating with a Node.js and Express REST API secured via JWT authentication and role-based access control. Data persistence and complex transaction queries are powered by Prisma ORM and MySQL, pulling live status telemetry from Paystack webhooks and VTU.ng fulfillment endpoints.",
     challenges:
-      "Handling large datasets in tables while keeping performance high – solved with server‑side pagination and lazy loading. Ensuring data consistency across real‑time updates from the mobile app – used WebSockets and optimistic UI updates. Also built a flexible role/permission system to restrict access to sensitive actions.",
+      "Maintaining real-time accuracy across high-frequency micro-transactions and third-party API callbacks — solved with indexed server-side filtering in Prisma/MySQL, clear status state machines (pending, completed, failed, refunded), and audit-friendly administrative controls for manual transaction resolution.",
     results:
-      "The admin panel reduced moderation time by 70% and gave platform owners clear visibility into user behavior, task flow, and revenue. It now supports thousands of daily active users and scales effortlessly as the platform grows.",
+      "Streamlined daily platform operations and financial reconciliation, giving administrators immediate visibility into cash flow, service margins, and transaction health while enabling fast customer issue resolution.",
     technologies: [
       "React",
       "TypeScript",
       "Tailwind CSS",
-      "Redux Toolkit",
-      "PHP",
+      "Node.js",
+      "Express",
+      "Prisma",
       "MySQL",
-      "WebSockets",
+      "REST API",
       "JWT",
+      "Paystack",
+      "VTU.ng",
     ],
     keyFeatures: [
-      "User management (view, suspend, verify)",
-      "Task moderation (approve/reject listings)",
-      "Payment and transaction monitoring",
-      "Real‑time analytics dashboard",
-      "Role‑based permissions (admin/moderator)",
-      "Dispute resolution tools",
-      "Audit logs and activity tracking",
-      "Push notification scheduling",
+      "Real-time revenue, wallet balance, and transaction analytics",
+      "User management (account inspection, wallet adjustments, status controls)",
+      "Comprehensive transaction monitoring (Paystack deposits & VTU.ng orders)",
+      "Service catalog and dynamic pricing management (data, airtime, bills, TV)",
+      "Transaction reconciliation and failed-order resolution tools",
+      "Role-based admin authentication and protected routes",
+      "Filterable audit logs and exportable transaction records",
     ],
-    githubUrl: "https://github.com/FBK-Manuel/skillwave",
-    liveUrl: "https://admin.skillwave.com",
-    image: "/project-skillwave.svg",
+    githubUrl: "https://github.com/FBK-Manuel/pretty-data",
+    liveUrl: "https://prettydata.ng/admin",
+    image: "/project-pretty-data-admin.svg", // update with your admin dashboard icon/logo path
     category: "Admin Panels & SaaS",
   },
 
